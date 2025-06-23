@@ -36,22 +36,6 @@ This approach bypasses the GUI entirely and connects to the container directly f
 
 > This command instructs Docker to **ex**ecute an **i**nteractive **t**erminal (`-it`) running the `/bin/bash` shell inside the container named `kali`. Your terminal prompt will immediately be replaced by the Kali shell prompt.
 
-[1] https://github.com/carwin/markdown-styleguide
-[2] https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax
-[3] https://google.github.io/styleguide/docguide/style.html
-[4] https://github.com/adam-p/markdown-here/wiki/markdown-cheatsheet
-[5] https://github.com/style-guides/Markdown
-[6] https://github.com/ryayoung/markdown-cheatsheet
-[7] https://docs.github.com/articles/about-writing-and-formatting-on-github
-[8] https://gist.github.com/apaskulin/1ad686e42c7165cb9c22f9fe1e389558
-[9] https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting
-[10] https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax
-[11] https://www.markdownguide.org/basic-syntax/
-[12] https://www.reddit.com/r/github/comments/13ekci5/i_read_the_fullgithubflavored_markdown_spec_so/
-[13] https://www.hatica.io/blog/best-practices-for-github-readme/
-[14] https://talk.commonmark.org/t/markdown-best-practices/3115
-[15] https://michaelcurrin.github.io/dev-cheatsheets/cheatsheets/markdown/common-formatting.html
-[16] https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-and-highlighting-code-blocks
-[17] https://github.com/ty-/spec-style-guide
+
 
 
