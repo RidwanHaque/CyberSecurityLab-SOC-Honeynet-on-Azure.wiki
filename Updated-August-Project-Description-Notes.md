@@ -4,6 +4,7 @@
 ### setup network security groups (firewalls in the cloud) 
 
 ### delete RDP inbound security rule to make our system vulnerable. 
+### Do this for both the Windows Virtual Machine and the Linux Virtual Machine
 
 * RDP port 3389 is exposed to the Internet. This is only recommended for testing. For production environments, we recommend using a VPN or private connection.
 * SSH port 22 is exposed to the Internet. This is only recommended for testing. For production environments, we recommend using a VPN or private connection.
@@ -12,3 +13,4 @@
 * Mysql DB port 3306 is exposed to the Internet. We do not recommend exposing database ports to the Internet and suggest only exposing them to your front-end tier inside your virtual network.
 * Postgres DB port 5432 is exposed to the Internet. We do not recommend exposing database ports to the Internet and suggest only exposing them to your front-end tier inside your virtual network.
 
+### We then add an inbound security rule that dangerously allows any inbound traffic
