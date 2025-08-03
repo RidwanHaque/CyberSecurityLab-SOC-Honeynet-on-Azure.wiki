@@ -14,3 +14,6 @@
 * Postgres DB port 5432 is exposed to the Internet. We do not recommend exposing database ports to the Internet and suggest only exposing them to your front-end tier inside your virtual network.
 
 ### We then add an inbound security rule that dangerously allows any inbound traffic
+
+## Inbound security rules control which incoming traffic can reach your cloud resources. They are essential for securing Azure VMs and services by enforcing only the access you specifically permit.
+
