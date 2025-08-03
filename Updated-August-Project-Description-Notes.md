@@ -17,7 +17,7 @@
 
 ## Inbound security rules control which incoming traffic can reach your cloud resources. They are essential for securing Azure VMs and services by enforcing only the access you specifically permit.
 
-## ### 1. TCP (Transmission Control Protocol)
+## 1. TCP (Transmission Control Protocol)
 * Connection-oriented: Establishes a connection before transmitting data.
 * Reliable: Ensures all data arrives, in order, and retransmits if something is lost.
 * Used for: Web browsing (HTTP/HTTPS), email (SMTP/IMAP/POP3), SSH, RDP, FTP, etc.
@@ -25,7 +25,7 @@
 * When to use: For applications where accuracy is more important than speed—like transferring files, logging into remote servers, or database communication.
 * Example ports: 22 (SSH), 3389 (RDP), 80/443 (HTTP/HTTPS).
 
-## ### 2. UDP (User Datagram Protocol)
+## 2. UDP (User Datagram Protocol)
 * Connectionless: No “handshake” before sending data.
 * Unreliable: No guarantee data will arrive, arrive in order, or even arrive at all. No automatic retransmission of lost packets.
 * Fast and lightweight.
