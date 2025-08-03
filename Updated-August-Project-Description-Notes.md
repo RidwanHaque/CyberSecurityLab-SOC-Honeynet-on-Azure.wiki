@@ -33,3 +33,8 @@
 * When to use: For time-sensitive applications where speed is more important than reliability—like live video, voice, or games.
 * Example ports: 53 (DNS), 67/68 (DHCP), 123 (NTP)
 
+### SSH stands for Secure Shell. It is a network protocol that allows you to securely connect to and control remote computers—like your Azure virtual machine—over the internet. Here’s an overview to clarify what SSH is and why you might delete its rule:
+* SSH lets you securely log into your VM over the internet using port 22.
+* Leaving SSH open makes your VM a target for hackers and automated attacks.
+* Deleting the SSH rule or restricting it to only trusted sources is a security best practice—minimizing your VM’s risk of compromise.
+
