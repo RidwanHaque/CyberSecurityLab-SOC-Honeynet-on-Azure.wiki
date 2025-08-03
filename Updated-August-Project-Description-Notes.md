@@ -38,3 +38,6 @@
 * Leaving SSH open makes your VM a target for hackers and automated attacks.
 * Deleting the SSH rule or restricting it to only trusted sources is a security best practice—minimizing your VM’s risk of compromise.
 
+<img width="815" height="628" alt="image" src="https://github.com/user-attachments/assets/e54febc8-c9ae-48bf-8c8b-268f1ffd71e7" />
+
+
