@@ -79,3 +79,11 @@ ssh is a secure protocol that lets you connect to Linux machines remotely.
 The first time you connect to a new machine, SSH shows a warning about the authenticity of the host (the fingerprint). This is to make sure you’re connecting to the correct machine, not an imposter (“man-in-the-middle” protection).
 
 You typed yes to trust this host, and SSH saved the key so you won’t see the warning again next time.
+
+
+now we setup the attacker machine and tried to RDC into our windows vm from there to replicate failed connection attempts. then we downloaded sql server into our attacker vm and replicated login attempts into our windows vm sql server. then we successfully logged into the windows vm sql server from our attacker vm. 
+
+<img width="1150" height="1037" alt="image" src="https://github.com/user-attachments/assets/91f76422-962e-4208-8ef3-edb1ae1f5cf0" />
+
+
+<img width="1155" height="1031" alt="image" src="https://github.com/user-attachments/assets/3f656e68-36b3-4e5a-9f4f-e63f079e68f3" />
