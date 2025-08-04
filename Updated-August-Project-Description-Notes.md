@@ -40,4 +40,13 @@
 
 <img width="815" height="628" alt="image" src="https://github.com/user-attachments/assets/e54febc8-c9ae-48bf-8c8b-268f1ffd71e7" />
 
+sql server to send logs to our windows event viewer which we can export to our log analytics and to our siem 
+
+
+<img width="1650" height="1039" alt="image" src="https://github.com/user-attachments/assets/1e927922-aacd-4dfb-8368-9d8317593836" />
+
+
+We have now created our sql database, and now we want to log all login attempts (first through event viewer)
+
+<img width="970" height="680" alt="image" src="https://github.com/user-attachments/assets/78f78ae9-b138-4ab8-b447-7c40cd852b35" />
 
