@@ -53,57 +53,29 @@ We have now created our sql database, and now we want to log all login attempts 
 
 
 
-Setting up the Linux VM
-
-Pinging 172.206.114.21 with 32 bytes of data:
-Reply from 172.206.114.21: bytes=32 time=27ms TTL=46
-Reply from 172.206.114.21: bytes=32 time=23ms TTL=46
-Reply from 172.206.114.21: bytes=32 time=28ms TTL=46
-Reply from 172.206.114.21: bytes=32 time=30ms TTL=46
-
-Ping statistics for 172.206.114.21:
-    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
-Approximate round trip times in milli-seconds:
-    Minimum = 23ms, Maximum = 30ms, Average = 27ms
-
-C:\Users\rhaque34>ssh labuser@172.206.114.21
-The authenticity of host '172.206.114.21 (172.206.114.21)' can't be established.
-ED25519 key fingerprint is SHA256:EShAVWOLBKqex5GQCu8rN8LQOIV6unyNFXIvtlrKQT0.
-This key is not known by any other names.
-Are you sure you want to continue connecting (yes/no/[fingerprint])? yes
-Warning: Permanently added '172.206.114.21' (ED25519) to the list of known hosts.
-labuser@172.206.114.21's password:
-Welcome to Ubuntu 24.04.2 LTS (GNU/Linux 6.11.0-1018-azure x86_64)
-
- * Documentation:  https://help.ubuntu.com
- * Management:     https://landscape.canonical.com
- * Support:        https://ubuntu.com/pro
-
- System information as of Mon Aug  4 17:58:36 UTC 2025
-
-  System load:  0.06              Processes:             137
-  Usage of /:   5.5% of 28.02GB   Users logged in:       0
-  Memory usage: 2%                IPv4 address for eth0: 10.0.0.5
-  Swap usage:   0%
-
-Expanded Security Maintenance for Applications is not enabled.
-
-0 updates can be applied immediately.
-
-Enable ESM Apps to receive additional future security updates.
-See https://ubuntu.com/esm or run: sudo pro status
 
 
-The list of available updates is more than a week old.
-To check for new updates run: sudo apt update
 
+## Setting up the Linux VM
 
-The programs included with the Ubuntu system are free software;
-the exact distribution terms for each program are described in the
-individual files in /usr/share/doc/*/copyright.
+ping 172.206.114.21
+The ping command sent small packets to the IP address of your Linux VM.
 
-Ubuntu comes with ABSOLUTELY NO WARRANTY, to the extent permitted by
-applicable law.
+The responses (“Reply from 172.206.114.21: bytes=32 time=27ms...”) mean:
 
-To run a command as administrator (user "root"), use "sudo <command>".
-See "man sudo_root" for details.
+The VM is online, reachable, and responding on the network.
+
+No packets were lost (Lost = 0 (0% loss)), so the connection is good.
+
+Round-trip times (23–30ms) indicate the time needed for the packets to travel, which is normal for virtual network infrastructure.
+
+2. SSH into the Linux VM
+You ran:
+
+text
+ssh labuser@172.206.114.21
+ssh is a secure protocol that lets you connect to Linux machines remotely.
+
+The first time you connect to a new machine, SSH shows a warning about the authenticity of the host (the fingerprint). This is to make sure you’re connecting to the correct machine, not an imposter (“man-in-the-middle” protection).
+
+You typed yes to trust this host, and SSH saved the key so you won’t see the warning again next time.
