@@ -87,3 +87,17 @@ now we setup the attacker machine and tried to RDC into our windows vm from ther
 
 
 <img width="1155" height="1031" alt="image" src="https://github.com/user-attachments/assets/3f656e68-36b3-4e5a-9f4f-e63f079e68f3" />
+
+
+
+
+This below showcases the log for login attempts to our linux machine and shows how vulnerable a linux machine is with open nsgs is. 
+
+<img width="1315" height="997" alt="image" src="https://github.com/user-attachments/assets/9322b3d9-23ed-47b7-a719-7d62247b0c7e" />
+
+
+
+
+
+
+<img width="580" height="415" alt="image" src="https://github.com/user-attachments/assets/1c5f3162-aa8e-4351-8104-b0d9f76012bb" />
